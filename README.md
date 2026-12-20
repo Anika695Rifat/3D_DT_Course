@@ -1,9 +1,8 @@
 # 3D Modelling for City Digital Twins – Student Submission
 
-**Student name:** _your name_
-**Student number:** _your number_
-**Area of interest / case study:** _short title_
-
+**Student name:** Anika Tahsin Rifat 
+**Student number:** s3193349
+**Area of interest / case study:** Oberbarmen, Wuppertal (Germany): an AI-assisted urban heat decision-support  system. 
 ## How to use this repository
 
 > **New to GitHub?** Read the step-by-step [Getting Started with GitHub guide](GITHUB_GUIDE.md). It explains every step with pictures and takes about 20 minutes. You don't need to install anything.
