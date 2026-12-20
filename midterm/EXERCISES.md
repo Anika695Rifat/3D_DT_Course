@@ -67,7 +67,7 @@ Understanding the edge and face was difficult but I solved it by using the stati
 - **How useful is it for your own digital twin? Will you use it in your final?**
   QGIS is most certainly important has already been used in assignment. With Blender as I approached deeper excercise, it seems helpful with geometry change or correction. 
 
-### Exercise A3: OSM to Blender 
+### Exercise A3: 3D building in Blender 
 
 **Result**
 
@@ -84,41 +84,43 @@ Understanding the edge and face was difficult but I solved it by using the stati
 - **What did you struggle with, and how did you solve it?**
  Several faces pointed the wrong way after extruding and cutting, so I had to clean up the face orientation. The window grid also needed many repeated inset steps. In UV editing it was taking  little bit more time than the others. 
 - **How useful is it for your own digital twin? Will you use it in your final?**
-This excercise helped me to see the difference of LOD 1 and 2.
+This excercise helped me to see the difference of LOD 1 and 2. it also helped me to learn how to add different details on building to add/ change for better representation. 
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: OSM to 3D model 
 
 **Result**
 
-![Exercise A4 result](figures/track-a/a4_result.png)
+![Exercise A4 result](figures\track-a\ex4_statistics.png) 
+![Exercise A4 result](figures\track-a\ex4_bufferedroads.png)
+![Exercise A4 result](figures\track-a\ex4_Roads_thickness_adjusted.png) 
 
-_Optional: link to an output file or online result._
+
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  I took OpenStreetMap roads in QGIS and split them by type (highway, tertiary highway, residential, service, cycleway, paths and parking). I buffered each type to a road width and saved them as separate layers. In Blender I imported them as seven objects, extruded them and exported the network as an FBX file.
 
-### Exercise A5: _name of the exercise_
+- **What did you struggle with, and how did you solve it?**
+  The road data was heavy and attribute tables were very large. So, creating the network based on road width took time. Also, at first the roads came out as walls about 29 m tall instead of thin surfaces which I  fixed it in Twinmotion by scaling the height of each layer down. 
+
+- **How useful is it for your own digital twin? Will you use it in your final?**
+  Partly useful. Splitting linear features by type and buffering them is similar to how I would handle sealed surfaces as a heat factor. I will not use the 3D roads in the final twin, which is built on a 70 m heat grid. 
+
+### Exercise A5: Twinmotion 
 
 **Result**
 
-![Exercise A5 result](figures/track-a/a5_result.png)
-
-_Optional: link to an output file or online result._
+![Exercise A5 result](figures\track-a\ex5_road_network_scale.png)
+![Exercise A5 result](figures\track-a\ex5_asphalt_scale.png)
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  In this excercise, I learned to use Twinmotion for the first time. I used version 2027.1. 
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  Although the instruction was clear and detail enough to follow, fixing the building and road layer to landscape relating to the origin reference was difficult. Which is why I could not complete the last two scripts. However, learning about materials, scale and other properties is new to me and I can use it in future. 
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
-
+ Limited. My twin is a web application with Cesium and 3D Tiles, which Twinmotion cannot serve as a web service. The main lesson is to check units, thickness and ground fit before any import.
 ---
 
